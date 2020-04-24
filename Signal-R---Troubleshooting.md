@@ -1,4 +1,4 @@
-# This page focuses on troubleshooting Signal R.  
+# Troubleshooting SignalR.  
 
 ### Log analytics azure- [SignalR Log analytics](https://docs.microsoft.com/en-us/azure/azure-signalr/signalr-tutorial-diagnostic-logs)
 * Collection - Collection of the log event. Allowed values are: Connection, Authorization and Throttling
