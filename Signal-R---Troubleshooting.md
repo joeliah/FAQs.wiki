@@ -1,12 +1,12 @@
 # Troubleshooting SignalR.  
 
-### Log analytics azure- [SignalR Log analytics](https://docs.microsoft.com/en-us/azure/azure-signalr/signalr-tutorial-diagnostic-logs)
+### Setup Log analytics azure- [SignalR Log analytics](https://docs.microsoft.com/en-us/azure/azure-signalr/signalr-tutorial-diagnostic-logs)
 * Collection - Collection of the log event. Allowed values are: Connection, Authorization and Throttling
 * OperationName - Operation name of the event (ConnectionAborted )
 * ConnectionId
 * Errors - - Connection count reaches limit, Internal server transient error, Service reloading etc
 
-### Logging - [SignalR Logging](https://docs.microsoft.com/en-us/aspnet/core/signalr/diagnostics?view=aspnetcore-3.1)
+### Setup Logging - [SignalR Logging](https://docs.microsoft.com/en-us/aspnet/core/signalr/diagnostics?view=aspnetcore-3.1)
 * Set logging on server or client
 * Set connection - HubConnectionBuilder with Configure Logging
 * Set logging to debug/console/file
@@ -28,7 +28,7 @@ Basics of Tracing -
 
 
 
-### Performance - [SignalR Performance](https://docs.microsoft.com/en-us/aspnet/signalr/overview/performance/signalr-performance) 
+### Performance Metrics/Counters - [SignalR Performance](https://docs.microsoft.com/en-us/aspnet/signalr/overview/performance/signalr-performance) 
 * Setup performance counter (signalr.exe)  
 Connection metrics  
 Message metrics  
